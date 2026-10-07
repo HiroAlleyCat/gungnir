@@ -51,9 +51,8 @@ from .transport import (
 # whole /api/* pattern during an event, and that is exactly the moment a
 # feeder still has to validate its key. A 429 or a challenge there reads to
 # the operator as a bad key. Same router, same body: /api/me and /endpoint/me
-# returned byte-identical 33-field responses when this was changed. hugin's
-# cf-l7-bypass-health probe deliberately calls BOTH and is the place that
-# still needs the /api/* form.
+# returned byte-identical 33-field responses when this was changed. Callers
+# that still need the /api/* form can pass me_url=.
 DEFAULT_API_URL = "https://wdgwars.pl/endpoint/upload/"
 ME_API_URL = "https://wdgwars.pl/endpoint/me"
 

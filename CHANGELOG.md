@@ -213,7 +213,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Verified before the switch: `/api/me` and `/endpoint/me` returned
   byte-identical 33-field 5008-byte responses for the same key
   (2026-09-15). Callers that need the old path can still pass
-  `me_url=`, and hugin's `cf-l7-bypass-health` probe deliberately calls both.
+  `me_url=`.
 
 ## [0.1.5] - An HTML error page is not a log line
 
